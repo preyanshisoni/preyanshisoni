@@ -1,7 +1,7 @@
 
 <h1 align="center">Hi I'm Preyanshi Soni</h1>
 
-<h3 align="center">Full Stack Developer | MERN Stack | AI Integration</h3>
+<h3 align="center">Full Stack Developer | MERN Stack | Gen AI </h3>
 
 <p align="center">
   Building modern web applications and exploring AI-powered solutions.
@@ -78,5 +78,5 @@
 ---
 
 <p align="center">
-  <i>Building, learning and growing every day! 🚀</i>
+  <i>Building, learning and growing every day </i>
 </p>
